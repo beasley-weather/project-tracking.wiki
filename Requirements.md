@@ -1,10 +1,13 @@
-Four Scripts to Create:
+TODO:
 
-1. generateSimulationDatabasesAccurite.py
+1. generateSimulationDatabasesAccurite.py (varun)
+2. transposeSchemaAccuriteToBeasley.py    (hasan)
+3. setupBBB.sh                            (kyle)
+4. setupServer.sh                         (hasan)
+5. arduinoCode.ino                        (kyle)
+6. contributerClient.exe                  (??)
 
-2. transposeSchemaAccuriteToBeasley.py
-
-================================================
+***
 
 1.
 
@@ -14,8 +17,7 @@ can be regenerated when the script is invoked.
 The script makes it easy to add more parameters to their schemas.
 The schema must be the WEEWX schem, not out schema.
 
-
-================================================
+***
 
 2.
 
