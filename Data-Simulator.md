@@ -1,0 +1,3 @@
+- Generate wind speed and temperate data in 4 database files (Acurite schema)
+- Data generation models, square, sin, duty high, duty low
+- Add into weewx.sdb archive table
