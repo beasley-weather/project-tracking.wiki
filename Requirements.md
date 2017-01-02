@@ -25,3 +25,30 @@ Use SQL commands to read from the .sdb of the weather station and put it into
 our schema.
 
 Only get windspeed and temperature for now.
+
+***
+
+3.
+
+This script will turn a normal BBB into our custom application for the weather station.
+It will install programs, configure weewx, run the daemon and setup communication with the server.
+
+***
+
+4.
+
+Similar to 3., write a script that turns a normal desktop computer into our weewx main server.
+After the script is run, the server should be able to accept data pushes from the BBB (weather station) and 
+accept data from kids' arduino SD cards.
+
+***
+
+5.
+
+Using an arduino nano, write some code to interface to an SD card to store windspeed and temperature readings in a basic format so that they can be plugged into a computer and uploaded to our server.
+
+***
+
+6.
+
+When kids have collected data on their arduino nano SD cards and it gets full, then they plug it into their computer at home, run this custom application which will let them submit their information to the server.
