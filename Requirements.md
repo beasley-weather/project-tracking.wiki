@@ -46,6 +46,8 @@ accept data from kids' arduino SD cards.
 5.
 
 Using an arduino nano, write some code to interface to an SD card to store windspeed and temperature readings in a basic format so that they can be plugged into a computer and uploaded to our server.
+Prior Art:
+https://www.arduino.cc/en/Tutorial/Datalogger
 
 ***
 
