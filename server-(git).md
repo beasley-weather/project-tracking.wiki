@@ -16,4 +16,4 @@ Note: numbers correspond to Function above.
 
 2. 
 
-3. http://weewx.com/ says "Uploads to your website using FTP or rsync". We can make the computer at the Beasley Neighborhood association the database, then pay to host a website. The database will send the updates webpages to the website server.
+3. http://weewx.com/ says "Uploads to your website using FTP or rsync". We can make the computer at the Beasley Neighborhood association the database, then pay to host a website. The database will send the updates webpages to the website server. Or, make them the same computer and do http://weewx.com/docs/usersguide.htm#integrating_with_webserver
