@@ -1,5 +1,9 @@
 Please see beasley-weather/server repo. It still has to be created.
 
+Questions
+-----
+1. What format does the database file () need to be in, in order for weewx to display a web page?
+
 Function
 --------
 1. Receive the sqlite3 database from the bbg and merge the "archive" table into the current one
