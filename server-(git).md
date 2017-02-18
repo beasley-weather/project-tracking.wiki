@@ -1,14 +1,14 @@
 Please see beasley-weather/server repo. It still has to be created.
 
-Function:
+Function
 --------
 1. Receive the sqlite3 database from the bbg and merge that tables into the current one
 2. Every 24 hours, the server makes a diff-copy: a diff between yesterdays backup and the current server sqlite database is stored
 3.
 
-Means/Implementation:
+Means/Implementation
 --------
-Note: numbers correspond to Function above.
+Note: numbers correspond to Function above.# 
 1. http://stackoverflow.com/questions/80801/how-can-i-merge-many-sqlite-databases 
 2.
 3.
