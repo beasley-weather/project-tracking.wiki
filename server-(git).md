@@ -1,4 +1,4 @@
-Please see beasley-weather/server repo. It still has to be created.
+Please see beasley-weather/server repo.
 
 Questions
 -----
