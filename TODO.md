@@ -1,12 +1,11 @@
 Kyle
--finish his items under "requirements"
--finish the requirements page
+Write server-side code that takes, merges and uses weewx to make webpage
 
 Varun
--finish his items under "requirements"
+Write a shell script/program to send sqlite3 file hourly to the server
 
 Hasan
--finish his items under "requirements"
+convert the schema on the acurite weather station into the extended schema. Use varuns data-generator repo as a sub for the physical weather station using wee_database command that he found, and the tutorial on how to add a custom reading to the database
 
 Asalat
 
