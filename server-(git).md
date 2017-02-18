@@ -12,7 +12,7 @@ Means/Implementation
 --------
 Note: numbers correspond to Function above.
 
-1. http://stackoverflow.com/questions/80801/how-can-i-merge-many-sqlite-databases 
+1. http://stackoverflow.com/questions/80801/how-can-i-merge-many-sqlite-databases http://weewx.com/docs/usersguide.htm#sqlite3
 
 2. 
 
