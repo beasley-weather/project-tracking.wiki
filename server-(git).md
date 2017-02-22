@@ -1,5 +1,9 @@
 Please see beasley-weather/server repo.
 
+In General:
+Syncs the database between BBG and front-end
+Notifies the front-end to trigger a merge using wee_database
+
 Questions
 -----
 1. What format does the database file () need to be in, in order for weewx to display a web page?
