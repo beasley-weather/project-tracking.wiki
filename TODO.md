@@ -2,6 +2,8 @@ Kyle
 ----
 Write server-side code that takes, merges and uses weewx to make webpage
 
+Get pressure working for the bmp180 for hasan
+
 Varun
 ----
 Write a shell script/program to send sqlite3 file hourly to the server
