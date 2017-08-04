@@ -1,7 +1,7 @@
 Kyle
 ----
 Write server-side code that takes, merges and uses weewx to make webpage
-
+At http://www.weewx.com/docs/usersguide.htm it indicates that we need an NTP daemon running on the bbg to avoid issues.
 Get pressure working for the bmp180 for hasan
 
 Varun
