@@ -1,5 +1,13 @@
 Kyle
 ----
+
+As of Oct 14
+-make a simplified setupBBG.sh, which only installs docker then installs the bbg docker container
+-create the bbg docker container, which has weewx and all other depencecies wrapped up
+-run docker on local machine, then onces its working deploy the docker on the BBG
+-once varun is done the POST to replace the rsync, he will help update my bbg code that goes into the bbg container
+
+Previous to Oct 14
 Write server-side code that takes, merges and uses weewx to make webpage
 At http://www.weewx.com/docs/usersguide.htm it indicates that we need an NTP daemon running on the bbg to avoid issues.
 
