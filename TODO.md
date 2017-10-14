@@ -31,6 +31,12 @@ Get pressure working for the bmp180 for hasan
 
 Varun
 ----
+
+As of Oct 14:
+-replace the manual system of cron job, rsync database to the server which waits for a filesystem change into an automated web post request. Once the server gets the post request with the web server it will merge the databases
+-create a docker container for the web code, create a branch in the server/ repo
+
+Previous to Oct 14
 Write a shell script/program to send sqlite3 file hourly to the server
 
 Hasan
