@@ -1,0 +1,1 @@
+The data transfer system will be responsible for transferring data between the weather station and the server. It will comprise of a HTTP client, HTTP server and a database interfacing system.
