@@ -1,6 +1,6 @@
 The data transfer system will be responsible for transferring data between the weather station and the server. It will comprise of a HTTP client, HTTP server and a database interfacing system.
 
-## [HTTP Client (dts-client)]((github.com/beasley-weather/dts-client)
+## [HTTP Client (dts-client)](github.com/beasley-weather/dts-client)
 The client will be responsible for querying the database local to the weather station at a fixed interval. The querying will be done using the weewx-orm library. During the query, the new data since previous query, will be extracted. The data will then be serialized and transferred to the central server over a POST HTTP request.
 
 ## [HTTP Server (dts-server)](github.com/beasley-weather/dts-server)
